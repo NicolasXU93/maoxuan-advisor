@@ -1,0 +1,4 @@
+interface:
+  display_name: "毛选参谋"
+  short_description: "识别主要矛盾，检索毛选原文，用独立反方意见检验行动方案"
+  default_prompt: "请用 $maoxuan-advisor 判断最影响结果的制约，独立审查反方观点，给出今天能做的第一步与改判条件。"
